@@ -110,7 +110,7 @@
   font-family: 'Fraunces', serif;
   font-size: 5.5rem;
   font-weight: 900;
-  color: rgba(43, 127, 216, 0.08);
+  color: rgba(47,111,94, 0.08);
   line-height: 1;
   pointer-events: none;
 }
@@ -129,11 +129,11 @@
 }
 ```
 
-**变体**: 编号颜色按品牌三色轮换（蓝/黄/红）
+**变体**: 编号颜色按品牌三色轮换（松针绿/琥珀金/陶土红）
 ```css
-.number-card:nth-child(3n+1) .card-number { color: rgba(43, 127, 216, 0.08); }
-.number-card:nth-child(3n+2) .card-number { color: rgba(244, 215, 88, 0.15); }
-.number-card:nth-child(3n) .card-number { color: rgba(232, 74, 95, 0.1); }
+.number-card:nth-child(3n+1) .card-number { color: rgba(47,111,94, 0.08); }
+.number-card:nth-child(3n+2) .card-number { color: rgba(232,184,109, 0.15); }
+.number-card:nth-child(3n) .card-number { color: rgba(196,92,74, 0.1); }
 ```
 
 ---
@@ -166,9 +166,9 @@
   margin-bottom: 14px;
 }
 /* pill颜色变体 */
-.tag-card .card-pill--blue { background: rgba(43,127,216,0.1); color: var(--blue); }
-.tag-card .card-pill--yellow { background: rgba(244,215,88,0.25); color: #9a8100; }
-.tag-card .card-pill--red { background: rgba(232,74,95,0.1); color: var(--red); }
+.tag-card .card-pill--blue { background: rgba(47,111,94,0.1); color: var(--blue); }
+.tag-card .card-pill--yellow { background: rgba(232,184,109,0.25); color: #9a8100; }
+.tag-card .card-pill--red { background: rgba(196,92,74,0.1); color: var(--red); }
 .tag-card .card-title {
   font-family: 'Noto Serif SC', serif;
   font-size: 1.05rem;
@@ -215,9 +215,9 @@
   font-size: 2.8rem;
 }
 /* icon区颜色变体 */
-.icon-card .card-icon-area--blue { background: rgba(43,127,216,0.06); }
-.icon-card .card-icon-area--yellow { background: rgba(244,215,88,0.12); }
-.icon-card .card-icon-area--red { background: rgba(232,74,95,0.06); }
+.icon-card .card-icon-area--blue { background: rgba(47,111,94,0.06); }
+.icon-card .card-icon-area--yellow { background: rgba(232,184,109,0.12); }
+.icon-card .card-icon-area--red { background: rgba(196,92,74,0.06); }
 .icon-card .card-content {
   flex: 1;
   padding: 18px 16px;
@@ -317,7 +317,7 @@
 .quote-handwrite {
   position: relative;
   padding: 28px 24px;
-  border: 2px dashed rgba(43,127,216,0.25);
+  border: 2px dashed rgba(47,111,94,0.25);
   border-radius: 12px;
   background: white;
 }
@@ -373,7 +373,7 @@
   font-weight: 900;
   margin-bottom: 12px;
   display: inline;
-  background: linear-gradient(to top, rgba(244,215,88,0.5) 45%, transparent 45%);
+  background: linear-gradient(to top, rgba(232,184,109,0.5) 45%, transparent 45%);
   line-height: 1.8;
   padding: 2px 4px;
 }
@@ -468,7 +468,7 @@
   font-family: 'Fraunces', serif;
   font-style: italic;
   font-size: clamp(1.4rem, 3vw, 2rem);
-  color: var(--blue, #2B7FD8);
+  color: var(--blue, #2F6F5E);
   opacity: 0.3;
   display: block;
   margin-bottom: 0.25rem;
@@ -491,7 +491,7 @@
 
 ### 3A. 极简留白式金句
 
-黄色短线分割 + 蓝色大字金句，极简但有力。适合观点页、引用页、总结页。
+琥珀金短线分割 + 松针绿大字金句，极简但有力。适合观点页、引用页、总结页。
 
 ```html
 <div class="key-insight quote-minimal">
@@ -514,20 +514,20 @@
   margin-bottom: 2rem;
 }
 .quote-minimal .quote-body .hl {
-  background: linear-gradient(transparent 60%, rgba(244,215,88,0.3) 60%);
+  background: linear-gradient(transparent 60%, rgba(232,184,109,0.3) 60%);
   padding: 0 4px;
 }
 .quote-minimal .quote-rule {
   width: 60px;
   height: 3px;
-  background: var(--yellow, #F4D758);
+  background: var(--yellow, #E8B86D);
   margin-bottom: 2rem;
 }
 .quote-minimal .quote-conclusion {
   font-family: 'Noto Serif SC', serif;
   font-size: 1.2rem;
   font-weight: 900;
-  color: var(--blue, #2B7FD8);
+  color: var(--blue, #2F6F5E);
   line-height: 1.7;
 }
 ```
@@ -549,7 +549,7 @@
   padding: 24px 28px;
   background: white;
   border-radius: 10px;
-  border: 1.5px dashed rgba(43, 127, 216, 0.3);
+  border: 1.5px dashed rgba(47,111,94, 0.3);
 }
 .quote-note-tag {
   position: absolute;
@@ -557,7 +557,7 @@
   left: 20px;
   font-family: 'Caveat', cursive;
   font-size: 1rem;
-  color: var(--blue, #2B7FD8);
+  color: var(--blue, #2F6F5E);
   background: var(--cream, #fefcf6);
   padding: 0 8px;
   font-weight: 700;
@@ -594,7 +594,7 @@
   transform: translateY(-50%);
   width: 3px;
   height: 60%;
-  background: var(--yellow, #F4D758);
+  background: var(--yellow, #E8B86D);
   border-radius: 2px;
 }
 .quote-typo p {
@@ -754,7 +754,7 @@ document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
   top: 0;
   bottom: 0;
   width: 1px;
-  background: rgba(232,74,95,0.2);
+  background: rgba(196,92,74,0.2);
 }
 .code-notebook .code-tab {
   padding: 8px 16px 8px 48px;
@@ -772,7 +772,7 @@ document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
   margin: 0;
   padding: 16px 20px 16px 48px;
   background-image: repeating-linear-gradient(
-    transparent, transparent 31px, rgba(43,127,216,0.05) 31px, rgba(43,127,216,0.05) 32px
+    transparent, transparent 31px, rgba(47,111,94,0.05) 31px, rgba(47,111,94,0.05) 32px
   );
 }
 ```
@@ -877,7 +877,7 @@ document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 .code-clean .str { color: var(--red); }
 .code-clean .cm { color: #94a3b8; }
 .code-clean .highlight-line {
-  background: rgba(43,127,216,0.06);
+  background: rgba(47,111,94,0.06);
   margin: 0 -32px;
   padding: 0 32px;
   border-left: 3px solid var(--blue);
@@ -905,14 +905,14 @@ document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
   padding: 36px 40px;
   background: var(--cream, #fefcf6);
   border-radius: 16px;
-  border: 2px solid var(--yellow, #F4D758);
+  border: 2px solid var(--yellow, #E8B86D);
   position: relative;
 }
 .viral-pullquote::before {
   content: '"';
   font-family: 'Fraunces', serif;
   font-size: 5rem;
-  color: var(--yellow, #F4D758);
+  color: var(--yellow, #E8B86D);
   position: absolute;
   top: -10px; left: 20px;
   opacity: 0.5;
@@ -958,13 +958,13 @@ document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
   line-height: 1.6;
 }
 .chat-bubble.user {
-  background: var(--yellow, #F4D758);
+  background: var(--yellow, #E8B86D);
   color: var(--ink, #1A1A2E);
   align-self: flex-end;
   border-bottom-right-radius: 4px;
 }
 .chat-bubble.ai {
-  background: var(--blue, #2B7FD8);
+  background: var(--blue, #2F6F5E);
   color: #fefcf6;
   align-self: flex-start;
   border-bottom-left-radius: 4px;
@@ -993,7 +993,7 @@ document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
   font-family: 'Fraunces', serif;
   font-size: clamp(3rem, 8vw, 7rem);
   font-weight: 900;
-  color: var(--blue, #2B7FD8);
+  color: var(--blue, #2F6F5E);
   opacity: 0.15;
   line-height: 0.85;
   display: block;
@@ -1057,7 +1057,7 @@ nav.scrolled {
   position: absolute;
   bottom: -4px; left: 0; right: 0;
   height: 2px;
-  background: var(--yellow, #F4D758);
+  background: var(--yellow, #E8B86D);
   transform: scaleX(0);
   transition: transform .25s ease-out;
 }
@@ -1122,9 +1122,9 @@ nav.scrolled {
   line-height: 1;
   pointer-events: none;
 }
-.chair-number-card:nth-child(1) .chair-big-num { color: rgba(43,127,216,0.08); }
-.chair-number-card:nth-child(2) .chair-big-num { color: rgba(244,215,88,0.15); }
-.chair-number-card:nth-child(3) .chair-big-num { color: rgba(232,74,95,0.08); }
+.chair-number-card:nth-child(1) .chair-big-num { color: rgba(47,111,94,0.08); }
+.chair-number-card:nth-child(2) .chair-big-num { color: rgba(232,184,109,0.15); }
+.chair-number-card:nth-child(3) .chair-big-num { color: rgba(196,92,74,0.08); }
 .chair-number-card h3 {
   font-family: 'Noto Serif SC', serif;
   font-size: 1.1rem;
@@ -1248,9 +1248,9 @@ nav.scrolled {
   position: relative;
   background: white;
 }
-.chair-dashed-card:nth-child(1) { border-color: rgba(43,127,216,0.3); }
-.chair-dashed-card:nth-child(2) { border-color: rgba(244,215,88,0.5); }
-.chair-dashed-card:nth-child(3) { border-color: rgba(232,74,95,0.3); }
+.chair-dashed-card:nth-child(1) { border-color: rgba(47,111,94,0.3); }
+.chair-dashed-card:nth-child(2) { border-color: rgba(232,184,109,0.5); }
+.chair-dashed-card:nth-child(3) { border-color: rgba(196,92,74,0.3); }
 .chair-dashed-card .chair-label {
   position: absolute;
   top: -10px;
@@ -1312,9 +1312,9 @@ nav.scrolled {
   position: relative;
   overflow: hidden;
 }
-.chair-gradient-card:nth-child(1) { background: linear-gradient(145deg, rgba(43,127,216,0.08), rgba(43,127,216,0.02)); }
-.chair-gradient-card:nth-child(2) { background: linear-gradient(145deg, rgba(244,215,88,0.15), rgba(244,215,88,0.03)); }
-.chair-gradient-card:nth-child(3) { background: linear-gradient(145deg, rgba(232,74,95,0.08), rgba(232,74,95,0.02)); }
+.chair-gradient-card:nth-child(1) { background: linear-gradient(145deg, rgba(47,111,94,0.08), rgba(47,111,94,0.02)); }
+.chair-gradient-card:nth-child(2) { background: linear-gradient(145deg, rgba(232,184,109,0.15), rgba(232,184,109,0.03)); }
+.chair-gradient-card:nth-child(3) { background: linear-gradient(145deg, rgba(196,92,74,0.08), rgba(196,92,74,0.02)); }
 .chair-gradient-card .chair-emoji {
   font-size: 2rem;
   margin-bottom: 16px;
@@ -1426,7 +1426,7 @@ nav.scrolled {
   padding: 24px 32px;
   background: var(--cream, #fefcf6);
   border-radius: 14px;
-  border: 1px solid rgba(43, 127, 216, 0.1);
+  border: 1px solid rgba(47,111,94, 0.1);
 }
 .system-flow span {
   font-size: 0.9rem;
@@ -1436,7 +1436,7 @@ nav.scrolled {
   box-shadow: 0 2px 8px rgba(0,0,0,.04);
 }
 .flow-arrow {
-  color: var(--blue, #2B7FD8);
+  color: var(--blue, #2F6F5E);
   font-size: 1.2rem;
   background: transparent !important;
   box-shadow: none !important;
@@ -1779,7 +1779,7 @@ Caveat字体标题 + 虚线边框，适合轻松/教程类内容。
 .ring {
   position: absolute;
   inset: -12px;
-  border: 2px dashed rgba(43,127,216,0.25);
+  border: 2px dashed rgba(47,111,94,0.25);
   border-radius: 50%;
   animation: heroSpin 20s linear infinite;
 }
@@ -1838,7 +1838,7 @@ Caveat字体标题 + 虚线边框，适合轻松/教程类内容。
 }
 .filter-tag.active {
   color: #fff;
-  background: var(--blue, #2B7FD8);
+  background: var(--blue, #2F6F5E);
 }
 .filter-tag:hover:not(.active) {
   background: rgba(0,0,0,.1);
@@ -1884,12 +1884,12 @@ Caveat字体标题 + 虚线边框，适合轻松/教程类内容。
   padding: 3px 10px;
   border-radius: 12px;
   font-size: 0.7rem;
-  background: rgba(43,127,216,0.1);
-  color: var(--blue, #2B7FD8);
+  background: rgba(47,111,94,0.1);
+  color: var(--blue, #2F6F5E);
   margin-bottom: 0.75rem;
 }
 .verdict {
-  border-left: 3px solid var(--blue, #2B7FD8);
+  border-left: 3px solid var(--blue, #2F6F5E);
   padding-left: 12px;
   font-size: 0.85rem;
   color: var(--ink-light, #4A4A5A);
@@ -2022,7 +2022,7 @@ Caveat字体标题 + 虚线边框，适合轻松/教程类内容。
   align-items: center;
   gap: 8px;
   padding: 14px 32px;
-  background: var(--blue, #2B7FD8);
+  background: var(--blue, #2F6F5E);
   color: #fff;
   border-radius: 12px;
   text-decoration: none;
@@ -2032,11 +2032,11 @@ Caveat字体标题 + 虚线边框，适合轻松/教程类内容。
 }
 .cta-button:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(43,127,216,0.3);
+  box-shadow: 0 8px 24px rgba(47,111,94,0.3);
 }
 ```
 
-**变体**: 黄色CTA — `background: var(--yellow); color: var(--ink);`
+**变体**: 琥珀金CTA — `background: var(--yellow); color: var(--ink);`
 
 ---
 
@@ -2088,7 +2088,7 @@ Caveat字体标题 + 虚线边框，适合轻松/教程类内容。
   font-family: 'Fraunces', serif;
   font-style: italic;
   font-size: clamp(1.4rem, 3vw, 2rem);
-  color: var(--blue, #2B7FD8);
+  color: var(--blue, #2F6F5E);
   opacity: 0.3;
   display: block;
   margin-bottom: 0.25rem;
@@ -2113,7 +2113,7 @@ Caveat字体标题 + 虚线边框，适合轻松/教程类内容。
   font-family: 'Fraunces', serif;
   font-size: clamp(3rem, 8vw, 6rem);
   font-weight: 900;
-  color: var(--blue, #2B7FD8);
+  color: var(--blue, #2F6F5E);
   opacity: 0.1;
   line-height: 0.85;
   display: block;
@@ -2141,7 +2141,7 @@ Caveat字体标题 + 虚线边框，适合轻松/教程类内容。
   font-family: 'Fraunces', serif;
   font-size: 2.5rem;
   font-weight: 700;
-  color: var(--yellow, #F4D758);
+  color: var(--yellow, #E8B86D);
   line-height: 1;
 }
 .editorial-col h4 {
@@ -2231,10 +2231,10 @@ Caveat字体标题 + 虚线边框，适合轻松/教程类内容。
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--yellow, #F4D758);
+  background: var(--yellow, #E8B86D);
 }
-.dot-row:nth-child(2n) .dot-dim::before { background: var(--blue, #2B7FD8); }
-.dot-row:nth-child(3n) .dot-dim::before { background: var(--red, #E84A5F); }
+.dot-row:nth-child(2n) .dot-dim::before { background: var(--blue, #2F6F5E); }
+.dot-row:nth-child(3n) .dot-dim::before { background: var(--red, #C45C4A); }
 .dot-val {
   font-size: 0.9rem;
   color: var(--ink, #1A1A2E);
@@ -2344,7 +2344,7 @@ Caveat字体标题 + 虚线边框，适合轻松/教程类内容。
   color: #4A4A5A;
 }
 .ticket-vintage .airline-row .badge {
-  background: var(--blue, #2B7FD8);
+  background: var(--blue, #2F6F5E);
   color: #fefcf6;
   padding: 2px 8px;
   font-size: 0.65rem;
@@ -2418,7 +2418,7 @@ Caveat字体标题 + 虚线边框，适合轻松/教程类内容。
   font-family: 'Fira Code', monospace;
   font-size: 1.4rem;
   font-weight: 600;
-  color: var(--red, #E84A5F);
+  color: var(--red, #C45C4A);
 }
 ```
 
@@ -2495,7 +2495,7 @@ Caveat字体标题 + 虚线边框，适合轻松/教程类内容。
 .ticket-editorial .time-divider {
   font-family: 'Fraunces', serif;
   font-size: clamp(2rem, 5vw, 3rem);
-  color: var(--yellow, #F4D758);
+  color: var(--yellow, #E8B86D);
   font-weight: 300;
 }
 .ticket-editorial .cities-line {
@@ -2518,7 +2518,7 @@ Caveat字体标题 + 虚线边框，适合轻松/教程类内容。
   margin-left: 6px;
 }
 .ticket-editorial .arrow-editorial {
-  color: var(--blue, #2B7FD8);
+  color: var(--blue, #2F6F5E);
   font-size: 1.2rem;
 }
 .ticket-editorial .meta-strip {
@@ -2551,7 +2551,7 @@ Caveat字体标题 + 虚线边框，适合轻松/教程类内容。
 
 ### §21C — 极简信息卡
 
-黑白为主+红色圆点点缀，信息紧凑。适合密集行程列表。
+黑白为主+陶土红圆点点缀，信息紧凑。适合密集行程列表。
 
 ```html
 <div class="ticket-minimal">
@@ -2603,7 +2603,7 @@ Caveat字体标题 + 虚线边框，适合轻松/教程类内容。
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--red, #E84A5F);
+  background: var(--red, #C45C4A);
 }
 .ticket-minimal .min-route {
   display: flex;
@@ -2847,7 +2847,7 @@ Caveat字体标题 + 虚线边框，适合轻松/教程类内容。
 
 ### §22C — 杂志格栅
 
-CSS Grid两栏布局、2px粗边框系统、酒店名跨列、日期蓝色大字高亮。适合信息密度高的行程总览。
+CSS Grid两栏布局、2px粗边框系统、酒店名跨列、日期松针绿大字高亮。适合信息密度高的行程总览。
 
 ```html
 <div class="hotel-grid">
@@ -3022,7 +3022,7 @@ CSS Grid两栏布局、2px粗边框系统、酒店名跨列、日期蓝色大字
 }
 .news-handwrite {
   font-family: 'Caveat', cursive;
-  color: var(--red, #E84A5F);
+  color: var(--red, #C45C4A);
   font-size: 1.3rem;
   transform: rotate(-2deg);
   margin-top: 12px;
@@ -3167,7 +3167,7 @@ CSS Grid两栏布局、2px粗边框系统、酒店名跨列、日期蓝色大字
   height: 1.2em;
 }
 .type-warn {
-  color: var(--red, #E84A5F);
+  color: var(--red, #C45C4A);
   font-weight: 700;
 }
 .type-cursor {
@@ -3915,9 +3915,9 @@ function flipStack() {
 ```css
 .tl-v2 .tc { text-align: center; padding: 28px 18px; }
 .tl-v2 .tc h3 { font-family: 'Noto Serif SC', serif; font-size: 1.5rem; font-weight: 900; display: inline; }
-.tl-v2 .tc:nth-child(1) h3 { background: linear-gradient(180deg, transparent 55%, rgba(43,127,216,.15) 55%); }
-.tl-v2 .tc:nth-child(2) h3 { background: linear-gradient(180deg, transparent 55%, rgba(244,215,88,.3) 55%); }
-.tl-v2 .tc:nth-child(3) h3 { background: linear-gradient(180deg, transparent 55%, rgba(232,74,95,.15) 55%); }
+.tl-v2 .tc:nth-child(1) h3 { background: linear-gradient(180deg, transparent 55%, rgba(47,111,94,.15) 55%); }
+.tl-v2 .tc:nth-child(2) h3 { background: linear-gradient(180deg, transparent 55%, rgba(232,184,109,.3) 55%); }
+.tl-v2 .tc:nth-child(3) h3 { background: linear-gradient(180deg, transparent 55%, rgba(196,92,74,.15) 55%); }
 .tl-v2 .tc:nth-child(4) h3 { background: linear-gradient(180deg, transparent 55%, rgba(128,90,213,.15) 55%); }
 .tl-v2 .tc p { font-size: .88rem; color: var(--ink-light); line-height: 1.6; margin-top: 10px; }
 ```
@@ -4000,11 +4000,11 @@ Your second line — keep it short
 
 **适用**: 标题高亮、成就展示、情绪表达。文字周围飘闪烁星星粒子。
 
-**颜色规则**：文字颜色和星光颜色互斥。蓝色文字配黄色+少量红色星光；黑色文字配黄色星光；黄色文字配蓝色星光。星光中红色占比不超过20%。
+**颜色规则**：文字颜色和星光颜色互斥。松针绿文字配琥珀金+少量陶土红星光；黑色文字配琥珀金星光；琥珀金文字配松针绿星光。星光中陶土红占比不超过20%。
 
 ```html
 <!-- data-sparkle-colors 为品牌色硬编码，品牌色如有修改需同步替换 -->
-<div class="sparkles-wrap" data-sparkle-colors="#F4D758,#F4D758,#E84A5F">
+<div class="sparkles-wrap" data-sparkle-colors="#E8B86D,#E8B86D,#C45C4A">
   <span class="sparkles-text">Build</span>
 </div>
 ```
@@ -4157,7 +4157,7 @@ document.querySelectorAll('[data-sparkle-colors]').forEach(el => {
 
 **适用**: CTA按钮、庆祝时刻、互动彩蛋。点击/长按元素时喷射彩色粒子。
 
-**颜色规则**：粒子以黄色+蓝色为主（各约40%），红色少量（约20%）。不出现红色按钮。
+**颜色规则**：粒子以琥珀金+松针绿为主（各约40%），陶土红少量（约20%）。不出现陶土红按钮。
 
 ```html
 <button class="cool-btn cool-btn-blue" data-cool="true">点我试试 ✨</button>
@@ -4174,7 +4174,7 @@ document.querySelectorAll('[data-sparkle-colors]').forEach(el => {
   border: none; transition: all 0.2s;
 }
 .cool-btn-blue { background: var(--blue); color: #fff; }
-.cool-btn-blue:hover { background: #1E5BA8; transform: translateY(-2px); }
+.cool-btn-blue:hover { background: #245A4C; transform: translateY(-2px); }
 .cool-btn-yellow { background: var(--yellow); color: var(--ink); }
 .cool-btn-yellow:hover { background: #e6c840; transform: translateY(-2px); }
 .cool-btn-outline { background: transparent; color: var(--ink); border: 2px solid var(--ink); }
@@ -4190,7 +4190,7 @@ document.querySelectorAll('[data-sparkle-colors]').forEach(el => {
 // Cool Mode粒子效果
 (function() {
   // 粒子颜色为品牌色硬编码，品牌色如有修改需同步替换
-  const colors = ['#2B7FD8','#2B7FD8','#F4D758','#F4D758','#F4D758','#E84A5F'];
+  const colors = ['#2F6F5E','#2F6F5E','#E8B86D','#E8B86D','#E8B86D','#C45C4A'];
   const sizes = [12,16,20,28,36];
   let particles = [], container, animating = false;
   function getContainer() {
@@ -4238,7 +4238,7 @@ document.querySelectorAll('[data-sparkle-colors]').forEach(el => {
 })();
 ```
 
-⚠️ 注意：粒子上限35个，超过不再生成。按钮不要用红色背景。粒子容器自动创建fixed全屏覆盖层。
+⚠️ 注意：粒子上限35个，超过不再生成。按钮不要用陶土红背景。粒子容器自动创建fixed全屏覆盖层。
 
 ---
 
@@ -4297,7 +4297,7 @@ document.querySelectorAll('[data-sparkle-colors]').forEach(el => {
 })();
 ```
 
-⚠️ 光标颜色用品牌蓝。打字速度100ms/字，删除50ms/字。多词循环时停顿1.5s。
+⚠️ 光标颜色用松针绿。打字速度100ms/字，删除50ms/字。多词循环时停顿1.5s。
 
 ---
 
@@ -4358,7 +4358,7 @@ document.querySelectorAll('[data-sparkle-colors]').forEach(el => {
 })();
 ```
 
-⚠️ hover颜色用品牌蓝。字体用衬线体（Noto Serif SC）效果最好。
+⚠️ hover颜色用松针绿。字体用衬线体（Noto Serif SC）效果最好。
 
 ---
 
@@ -4427,25 +4427,25 @@ document.querySelectorAll('[data-sparkle-colors]').forEach(el => {
 
 适用场景：`正文重点` `教程` `引用` `金句标注`
 
-模拟真人用马克笔的效果标注文字。4种变体：黄色荧光、蓝色波浪下划线、红色画圈、蓝色方框。
+模拟真人用马克笔的效果标注文字。4种变体：琥珀金荧光、松针绿波浪下划线、陶土红画圈、松针绿方框。
 
 ```html
-<!-- 黄色荧光笔 -->
+<!-- 琥珀金荧光笔 -->
 <span class="hl-yellow">重点文字</span>
 
-<!-- 蓝色波浪下划线 -->
+<!-- 松针绿波浪下划线 -->
 <span class="hl-blue-underline">重点文字</span>
 
-<!-- 红色画圈 -->
+<!-- 陶土红画圈 -->
 <span class="hl-red-circle">关键词</span>
 
-<!-- 蓝色方框 -->
+<!-- 松针绿方框 -->
 <span class="hl-box">术语</span>
 ```
 
 ```css
 .hl-yellow {
-  background: linear-gradient(180deg, transparent 60%, rgba(244,215,88,0.4) 60%);
+  background: linear-gradient(180deg, transparent 60%, rgba(232,184,109,0.4) 60%);
   padding: 0 4px;
   border-radius: 2px;
 }
@@ -4469,7 +4469,7 @@ document.querySelectorAll('[data-sparkle-colors]').forEach(el => {
 }
 ```
 
-⚠️ 荧光笔用黄色40%透明度。画圈用不规则border-radius制造手绘感。一个段落最多标注2处，不要过度使用。
+⚠️ 荧光笔用琥珀金40%透明度。画圈用不规则border-radius制造手绘感。一个段落最多标注2处，不要过度使用。
 
 ---
 
@@ -4507,7 +4507,7 @@ document.querySelectorAll('[data-sparkle-colors]').forEach(el => {
 }
 ```
 
-⚠️ 需要Google Font: Bangers。圆点用红色+黄色底。一个页面最多出现1次，不要过度使用。
+⚠️ 需要Google Font: Bangers。圆点用陶土红+琥珀金底。一个页面最多出现1次，不要过度使用。
 
 ---
 
@@ -4576,4 +4576,4 @@ document.querySelectorAll('[data-sparkle-colors]').forEach(el => {
 })();
 ```
 
-⚠️ 旋转速度12s一圈。文字颜色用品牌蓝。中心圆用品牌黄。文字末尾加空格或符号分隔。
+⚠️ 旋转速度12s一圈。文字颜色用松针绿。中心圆用琥珀金。文字末尾加空格或符号分隔。

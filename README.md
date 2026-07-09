@@ -2,9 +2,12 @@
 
 一套给 AI 看的个人品牌设计系统。
 
+本 fork 默认三色已本地化为 Palette A · 松间手账：松针绿 / 琥珀金 / 陶土红。
+变量名保留 `--blue` / `--yellow` / `--red` 以兼容原 Esther 模板。
+
 把审美写成操作手册，AI 每次帮你做页面时必须翻这本手册，不能自由发挥。**限制 AI 的自由度 = 保证输出质量。**
 
-> ⚠️ **使用前请先完成 `brand-dna.md` 的配置：** 默认品牌色可直接使用，如需替换成你自己的请同步修改模板变量；并放入你自己的头像。
+> ⚠️ **使用前请先完成 `brand-dna.md` 的配置：** Palette A 默认品牌色和头像可直接使用，如需替换成你自己的请同步修改模板变量和头像文件。
 
 ---
 
@@ -105,8 +108,8 @@ esther-design-system/
 │   ├── template-app.html           App型模板
 │   ├── template-cards.html         小红书卡片模板
 │   ├── html2canvas.min.js          卡片导出依赖
-│   ├── avatar-placeholder.svg      占位头像(可替换为你自己的 avatar.jpg)
-│   └── avatar.jpg                  ← 你的头像(需自行放入,仓库未附带)
+│   ├── avatar-placeholder.svg      占位头像(保留备用)
+│   └── avatar.jpg                  Palette A fork 默认头像(可替换)
 └── references/                 ← 规则和零件(知识库)
     ├── layouts.md                  16种布局模式(附完整代码)
     ├── components.md               组件库(51组件,完整HTML+CSS)
@@ -138,13 +141,13 @@ AI 每次做设计必须按这个顺序走：
 
 ## 品牌基因速览
 
-### 三色（默认配色，可在brand-dna.md中替换为你自己的）
+### 三色（本 fork 默认 Palette A · 松间手账，可在brand-dna.md中替换为你自己的）
 
-| 颜色 | 色值 | 比例 |
-|------|------|------|
-| 主色 | `#2B7FD8` | 60% |
-| 强调色 | `#F4D758` | 30% |
-| 点缀色 | `#E84A5F` | 10% |
+| 角色 | 色名 | 色值 | 比例 |
+|------|------|------|------|
+| 主色 | 松针绿 | `#2F6F5E` | 60% |
+| 强调色 | 琥珀金 | `#E8B86D` | 30% |
+| 点缀色 | 陶土红 | `#C45C4A` | 10% |
 
 ### 字体
 
@@ -185,8 +188,10 @@ AI 每次做设计必须按这个顺序走：
 ## 怎么用
 
 1. Fork 或克隆本仓库
-2. 放入你的头像 `assets/avatar.jpg`
-3. （可选）打开 `brand-dna.md`，把默认品牌色替换成你自己的，并同步修改 `assets/template-*.html` 里 `:root` 的变量。注意：公众号模板（`template-wechat.html`）全部是内联样式，没有 CSS 变量，需要手动搜索替换色值。快捷方法：在所有模板文件中搜索 `#2B7FD8` 替换为你的主色，`#F4D758` 替换为你的强调色，`#E84A5F` 替换为你的点缀色
+2. 如需个性化头像，覆盖 `assets/avatar.jpg`
+3. （可选）打开 `brand-dna.md`，把 Palette A · 松间手账默认品牌色替换成你自己的，并同步修改 `assets/template-*.html` 里 `:root` 的变量。
+   注意：公众号模板（`template-wechat.html`）全部是内联样式，没有 CSS 变量，需要手动搜索替换色值。
+   快捷方法：在所有模板文件中搜索 `#2F6F5E` 替换为你的主色，`#E8B86D` 替换为你的强调色，`#C45C4A` 替换为你的点缀色
 4. 把 `assets/template-cards.html` 中的作者名替换成你自己的
 5. 把仓库链接发给你的 AI Agent，跟它说：
 
@@ -199,6 +204,7 @@ AI 每次做设计必须按这个顺序走：
 ## Credits
 
 - 方法论灵感来源于 [归藏](https://github.com/guizang) 的 PPT Skill——“限制AI的自由度 = 保证输出质量”这个核心思路参考了他的设计
+- 本 fork 保留 ESTHER不二 / esthersjw 的 CC BY-NC-SA 署名要求，默认三色本地化为 Palette A · 松间手账：松针绿 / 琥珀金 / 陶土红
 - Built with [Cola](https://colaos.ai) — the first OS with a soul
 
 ---
