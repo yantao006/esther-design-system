@@ -107,6 +107,7 @@ esther-design-system/
 │   ├── template-landing.html       活动页模板
 │   ├── template-app.html           App型模板
 │   ├── template-cards.html         小红书卡片模板
+│   ├── template-wechat.html        公众号排版模板
 │   ├── html2canvas.min.js          卡片导出依赖
 │   ├── avatar-placeholder.svg      占位头像(保留备用)
 │   └── avatar.jpg                  Palette A fork 默认头像(可替换)

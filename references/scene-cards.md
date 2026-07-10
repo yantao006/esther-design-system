@@ -113,7 +113,7 @@
 
 用于 Twitter/Instagram 等出海平台的英文卡片，在上述规范基础上调整：
 
-- 标题/金句用 **Fraunces italic**（替代中文的 Noto Serif SC），手写标注用 **Caveat**
+- 英文标题/金句用 **Fraunces italic**，中文标题/金句继续用 **Huiwen Mincho / Noto Serif SC**，手写标注用 **Caveat**
 - 文案风格：除专有名词/缩写外全小写，句首字母大写
 - 英文单词较长，标题字号可比中文规范上浮（封面可到 110-130px），注意单词换行不截断
 - 尾页 CTA 用你的固定英文短语替代「关注 + 作者名」，签名档用英文版（见 `components.md` #43）

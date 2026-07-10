@@ -2989,7 +2989,7 @@ CSS Grid两栏布局、2px粗边框系统、酒店名跨列、日期松针绿大
   padding: clamp(40px, 6vh, 80px) clamp(24px, 4vw, 60px);
 }
 .masthead {
-  font-family: 'Playfair Display', 'Noto Serif SC', serif;
+  font-family: var(--font-en-display, 'Fraunces', Georgia, serif);
   font-size: clamp(2rem, 5vw, 3.5rem);
   font-weight: 900;
   text-align: center;
@@ -3011,7 +3011,7 @@ CSS Grid两栏布局、2px粗边框系统、酒店名跨列、日期松针绿大
   line-height: 1.85;
 }
 .news-headline {
-  font-family: 'Playfair Display', 'Noto Serif SC', serif;
+  font-family: var(--font-zh-title, 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif);
   font-size: 1.3rem;
   font-weight: 900;
   margin-bottom: 10px;
@@ -3085,7 +3085,7 @@ CSS Grid两栏布局、2px粗边框系统、酒店名跨列、日期松针绿大
   z-index: 2;
 }
 .mag-title {
-  font-family: 'Playfair Display', 'Fraunces', 'Noto Serif SC', serif;
+  font-family: var(--font-en-display, 'Fraunces', Georgia, serif);
   font-size: clamp(3rem, 9vw, 6rem);
   font-weight: 900;
   color: #fff;
@@ -3146,7 +3146,7 @@ CSS Grid两栏布局、2px粗边框系统、酒店名跨列、日期松针绿大
   background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='100' height='100' fill='none' stroke='%23e8e4dc' stroke-width='0.5'/%3E%3C/svg%3E");
 }
 .type-header {
-  font-family: 'DM Mono', 'Fira Code', monospace;
+  font-family: var(--font-mono, 'Fira Code', ui-monospace, monospace);
   font-size: 1.8rem;
   font-weight: 400;
   border-bottom: 2px solid #333;
@@ -3155,7 +3155,7 @@ CSS Grid两栏布局、2px粗边框系统、酒店名跨列、日期松针绿大
   margin-bottom: 2rem;
 }
 .type-content {
-  font-family: 'DM Mono', 'Fira Code', monospace;
+  font-family: var(--font-mono, 'Fira Code', ui-monospace, monospace);
   font-size: 0.88rem;
   line-height: 2.4;
   max-width: 650px;
@@ -3186,7 +3186,7 @@ CSS Grid两栏布局、2px粗边框系统、酒店名跨列、日期松针绿大
 ```
 
 **使用原则**：
-- 等宽字体只用 `DM Mono` 或 `Fira Code`
+- 等宽字体只用 `Fira Code` 或 `--font-mono`
 - 行距宽松（line-height ≥ 2），营造逐行阅读的节奏感
 - 用 `>` 前缀模拟引用/输入，用 `##` 模拟标题层级
 - 闪烁光标用CSS animation实现，增加“正在输入”的动态感
@@ -3843,7 +3843,7 @@ function flipStack() {
 ```html
 <section style="min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #EFE8D8; text-align: center; padding: 60px;">
   <div>
-    <p style="font-family: 'Libre Baskerville', serif; font-style: italic; font-size: clamp(1.5rem, 3.5vw, 2.5rem); line-height: 1.8; max-width: 750px; color: #2C2A26;">"Quote text here."</p>
+    <p style="font-family: var(--font-en-display, 'Fraunces', Georgia, serif); font-style: italic; font-size: clamp(1.5rem, 3.5vw, 2.5rem); line-height: 1.8; max-width: 750px; color: #2C2A26;">"Quote text here."</p>
     <p style="font-size: 0.75rem; color: #8E8880; margin-top: 24px; letter-spacing: 0.15em; text-transform: uppercase;">— Attribution</p>
   </div>
 </section>
@@ -3863,7 +3863,7 @@ function flipStack() {
     <img src="[portrait]" style="width: 100%; height: 100%; object-fit: cover;">
   </div>
   <div style="width: 55%; padding: 60px 80px;">
-    <p style="font-family: 'Libre Baskerville', serif; font-style: italic; font-size: clamp(1.1rem, 2.2vw, 1.5rem); line-height: 2;">"Quote"</p>
+    <p style="font-family: var(--font-en-display, 'Fraunces', Georgia, serif); font-style: italic; font-size: clamp(1.1rem, 2.2vw, 1.5rem); line-height: 2;">"Quote"</p>
     <p style="font-size: 0.72rem; color: #B87333; margin-top: 20px; font-weight: 600; letter-spacing: 0.1em;">ATTRIBUTION</p>
     <p style="font-size: 0.78rem; color: #8E8880; margin-top: 16px; line-height: 1.8;">Summary text.</p>
   </div>
@@ -3879,7 +3879,7 @@ function flipStack() {
 ```html
 <section style="min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #F5F5F0; padding: 60px;">
   <div style="max-width: 500px; text-align: left;">
-    <p style="font-family: 'Libre Baskerville', serif; font-size: 1.1rem; line-height: 2.2; color: #2C2A26;">"Quote text here."</p>
+    <p style="font-family: var(--font-en-display, 'Fraunces', Georgia, serif); font-size: 1.1rem; line-height: 2.2; color: #2C2A26;">"Quote text here."</p>
     <div style="display: flex; align-items: center; gap: 12px; margin-top: 32px;">
       <div style="width: 32px; height: 1px; background: #D4A574;"></div>
       <span style="font-size: 0.68rem; color: #8E8880; letter-spacing: 0.12em; text-transform: uppercase;">Attribution</span>
@@ -4358,7 +4358,7 @@ document.querySelectorAll('[data-sparkle-colors]').forEach(el => {
 })();
 ```
 
-⚠️ hover颜色用松针绿。字体用衬线体（Noto Serif SC）效果最好。
+⚠️ hover颜色用松针绿。字体用中文标题栈（Huiwen Mincho / Noto Serif SC）效果最好。
 
 ---
 

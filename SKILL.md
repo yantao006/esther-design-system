@@ -36,6 +36,7 @@ repo: https://github.com/esthersjw/esther-design-system
 - 活动页/Landing → `assets/template-landing.html`
 - App型/功能型 → `assets/template-app.html`
 - **图文卡片** → `assets/template-cards.html`
+- **公众号排版** → `assets/template-wechat.html`
 
 **从模板开始改，不从零写。**
 
