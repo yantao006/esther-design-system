@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Layout Playground · 16种布局模式预览</title>
+  <title>Layout Playground · 17种布局模式预览</title>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,700&family=Caveat:wght@400;700&family=Fira+Code:wght@400;500;600&family=Noto+Serif+SC:wght@700;900&family=Noto+Sans+SC:wght@400;500;700;900&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <style>
     :root { --_esther-ds: "esthersjw-v1";
@@ -500,7 +500,111 @@
       font-weight: 700;
     }
 
-    /* 14. Tab切换 */
+    /* 14. EqualPair等权双栏情报对照 */
+    .mini-equalpair-demo {
+      display: grid;
+      gap: 14px;
+    }
+    .mini-equalpair-demo .demo-row-label {
+      display: inline-flex;
+      width: fit-content;
+      align-items: center;
+      font-size: 0.62rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--blue);
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 4px;
+      background: rgba(47,111,94,0.08);
+    }
+    .mini-equalpair-demo .demo-row-label.bad-label {
+      color: var(--red);
+      background: rgba(196,92,74,0.08);
+    }
+    .mini-equalpair {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-items: stretch;
+      gap: 12px;
+    }
+    .mini-equalpair .intel-card {
+      min-height: 132px;
+      background: #fff;
+      border-radius: 10px;
+      border: 1px solid rgba(47,111,94,0.12);
+      padding: 14px;
+      display: grid;
+      grid-template-rows: auto minmax(0, 1fr) auto;
+      gap: 8px;
+    }
+    .mini-equalpair .intel-title {
+      font-size: 0.76rem;
+      line-height: 1.35;
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .mini-equalpair .intel-body {
+      display: grid;
+      align-content: start;
+      gap: 5px;
+    }
+    .mini-equalpair .intel-strip {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+      padding-top: 8px;
+      border-top: 1px solid rgba(26,26,46,0.08);
+    }
+    .mini-equalpair .intel-chip {
+      min-width: 0;
+      border-radius: 5px;
+      background: rgba(47,111,94,0.08);
+      color: var(--blue);
+      font-size: 0.62rem;
+      font-weight: 700;
+      padding: 4px 6px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .mini-equalpair.bad .intel-card:first-child {
+      grid-template-rows: auto 1fr;
+      opacity: 0.62;
+    }
+    .mini-equalpair.bad .intel-card.dump {
+      display: block;
+      border-color: rgba(196,92,74,0.3);
+      box-shadow: inset 4px 0 0 rgba(196,92,74,0.35);
+    }
+    .mini-equalpair.bad .dump-pile {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin: 7px 0;
+    }
+    .mini-equalpair.bad .dump-pile span {
+      font-size: 0.55rem;
+      color: var(--red);
+      background: rgba(196,92,74,0.08);
+      border-radius: 4px;
+      padding: 2px 5px;
+    }
+    .mini-equalpair.bad .tiny-list {
+      list-style: none;
+      display: grid;
+      gap: 3px;
+      margin: 0;
+      padding: 0;
+      color: var(--ink-light);
+      font-size: 0.58rem;
+      line-height: 1.35;
+    }
+
+    /* 15. Tab切换 */
     .mini-tab {
       max-width: 100%;
     }
@@ -532,7 +636,7 @@
       box-shadow: 0 2px 8px rgba(0,0,0,0.04);
     }
 
-    /* 15. 无限画布 */
+    /* 16. 无限画布 */
     .mini-canvas {
       position: relative;
       height: 200px;
@@ -554,7 +658,7 @@
     .mini-canvas .fc3 { top: 40px; right: 40px; border-top: 3px solid var(--yellow); }
     .mini-canvas .fc4 { bottom: 30px; left: 100px; border-top: 3px solid var(--red); }
 
-    /* 16. Sticky杂志 */
+    /* 17. Sticky杂志 */
     .mini-sticky-mag {
       display: grid;
       grid-template-columns: 120px 1fr;
@@ -624,6 +728,7 @@
       .mini-hstep { grid-template-columns: 1fr; gap: 16px; }
       .mini-hstep::before { display: none; }
       .mini-split { grid-template-columns: 1fr; }
+      .mini-equalpair { grid-template-columns: 1fr; }
       .mini-timeline-center .item { grid-template-columns: 1fr; }
       .mini-sticky-mag { grid-template-columns: 1fr; }
       .mini-sticky-mag .sidebar { display: none; }
@@ -644,7 +749,7 @@
 <div class="tri-bar"><span></span><span></span><span></span></div>
 
 <nav class="top-nav">
-  <h1>Layout Playground<span>· 16种布局模式预览</span></h1>
+  <h1>Layout Playground<span>· 17种布局模式预览</span></h1>
 </nav>
 
 <div class="page-container">
@@ -930,10 +1035,74 @@
     <div class="scene-tag">问题vs方案对比、冲突展示、before/after</div>
   </div>
 
-  <!-- 14. Tab切换单栏 -->
+  <!-- 14. 等权双栏情报对照 EqualPair -->
   <div class="layout-block">
     <div class="layout-header">
-      <h2><span class="num">14</span>Tab切换单栏（Dashboard型）</h2>
+      <h2><span class="num">14</span>等权双栏情报对照 EqualPair</h2>
+    </div>
+    <div class="preview-box">
+      <div class="mini-equalpair-demo">
+        <span class="demo-row-label">Good</span>
+        <div class="mini-equalpair">
+          <div class="intel-card">
+            <div class="intel-title">机会信号</div>
+            <div class="intel-body">
+              <div class="ph-text medium"></div>
+              <div class="ph-text short"></div>
+              <div class="ph-text xshort"></div>
+            </div>
+            <div class="intel-strip">
+              <span class="intel-chip">强度 82</span>
+              <span class="intel-chip">可信 高</span>
+            </div>
+          </div>
+          <div class="intel-card">
+            <div class="intel-title">风险信号</div>
+            <div class="intel-body">
+              <div class="ph-text medium"></div>
+              <div class="ph-text short"></div>
+              <div class="ph-text xshort"></div>
+            </div>
+            <div class="intel-strip">
+              <span class="intel-chip">强度 71</span>
+              <span class="intel-chip">可信 中</span>
+            </div>
+          </div>
+        </div>
+        <span class="demo-row-label bad-label">Bad</span>
+        <div class="mini-equalpair bad">
+          <div class="intel-card">
+            <div class="intel-title">机会</div>
+            <div class="intel-body">
+              <div class="ph-text short"></div>
+            </div>
+          </div>
+          <div class="intel-card dump">
+            <div class="intel-title">风险信号 + 证据 + 标签 + 备注</div>
+            <div class="ph-text medium"></div>
+            <div class="dump-pile">
+              <span>高优先级</span>
+              <span>待确认</span>
+              <span>新增</span>
+              <span>外部依赖</span>
+              <span>长尾</span>
+            </div>
+            <ul class="tiny-list">
+              <li>证据被塞进同一张卡片</li>
+              <li>指标和标签混在一起</li>
+              <li>右侧明显比左侧更重</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scene-tag">App型洞察卡、风险/机会并列、AI分析结果、同级情报对照</div>
+  </div>
+
+  <!-- 15. Tab切换单栏 -->
+  <div class="layout-block">
+    <div class="layout-header">
+      <h2><span class="num">15</span>Tab切换单栏（Dashboard型）</h2>
     </div>
     <div class="preview-box">
       <div class="mini-tab">
@@ -953,10 +1122,10 @@
     <div class="scene-tag">个人看板、功能切换、数据面板</div>
   </div>
 
-  <!-- 15. 无限画布 -->
+  <!-- 16. 无限画布 -->
   <div class="layout-block">
     <div class="layout-header">
-      <h2><span class="num">15</span>无限画布（Canvas型）</h2>
+      <h2><span class="num">16</span>无限画布（Canvas型）</h2>
     </div>
     <div class="preview-box" style="padding:0; overflow:hidden; border-radius:12px;">
       <div class="mini-canvas">
@@ -969,10 +1138,10 @@
     <div class="scene-tag">白板应用、信息可视化、自由布局</div>
   </div>
 
-  <!-- 16. Sticky编号侧栏 + 大图杂志卡片 -->
+  <!-- 17. Sticky编号侧栏 + 大图杂志卡片 -->
   <div class="layout-block">
     <div class="layout-header">
-      <h2><span class="num">16</span>Sticky编号侧栏 + 大图杂志卡片</h2>
+      <h2><span class="num">17</span>Sticky编号侧栏 + 大图杂志卡片</h2>
     </div>
     <div class="preview-box">
       <div class="mini-sticky-mag">

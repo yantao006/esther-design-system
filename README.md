@@ -65,7 +65,7 @@
 
 ### 📜 布局 Playground
 
-16种经过验证的布局模式一览。
+17种经过验证的布局模式一览。
 
 🔗 [在线预览](https://esthersjw.github.io/esther-design-system/demo-layouts.html)
 
@@ -89,7 +89,7 @@ brand-dna.md + references/*(规范 - 能用什么不能用什么)
 assets/template-*.html(起点 - 从模板改,不从零写)
 ```
 
-- AI 不能随便发明布局 → 只能从 16 种里选
+- AI 不能随便发明布局 → 只能从 17 种里选
 - AI 不能随便用颜色 → 只能用你定义的品牌色 + 扩展规则
 - AI 不能随便写样式 → 必须从组件库里选
 - AI 做完要自检 → 对照 checklist 逐条过，P0 不过就打回
@@ -112,7 +112,7 @@ esther-design-system/
 │   ├── avatar-placeholder.svg      占位头像(保留备用)
 │   └── avatar.jpg                  Palette A fork 默认头像(可替换)
 └── references/                 ← 规则和零件(知识库)
-    ├── layouts.md                  16种布局模式(附完整代码)
+    ├── layouts.md                  17种布局模式(附完整代码)
     ├── components.md               组件库(51组件,完整HTML+CSS)
     ├── checklist.md                质量检查清单(P0/P1/P2)
     ├── scene-tutorial.md           教程场景规范

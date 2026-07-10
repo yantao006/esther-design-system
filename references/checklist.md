@@ -18,6 +18,9 @@
 - [ ] 每个section布局形式不同
 - [ ] clamp()做fluid sizing
 - [ ] 没有使用任何HTML默认样式（默认blockquote、默认border-left引用、无样式ul/ol、默认table）——所有组件必须从components.md选用
+- [ ] App型页面的section标题默认无装饰性图标，短CJK标题保持单行
+- [ ] App型等权双栏情报对照共用同一骨架、同高卡片、同标题处理和同密度预算
+- [ ] App型等权双栏情报对照没有 asymmetric dumping，一侧不能变成密集杂项堆
 
 ---
 

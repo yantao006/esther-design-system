@@ -1,6 +1,6 @@
 # 布局模式库
 
-> 16种经过验证的布局模式，按使用频率排序。每个section选不同的布局，组合使用。
+> 17种经过验证的布局模式，按使用频率排序。每个section选不同的布局，组合使用。
 
 ---
 
@@ -511,7 +511,111 @@
 
 ---
 
-## 14. Tab切换单栏（Dashboard型）
+## 14. 等权双栏情报对照 EqualPair
+
+**适用**: App型洞察卡、风险/机会并列、AI分析结果、同级情报对照
+
+```html
+<section class="equal-pair" aria-label="情报对照">
+  <article class="equal-pair__item">
+    <h3 class="equal-pair__title">机会信号</h3>
+    <p class="equal-pair__body">一句完整判断，解释这个信号为什么值得被看见。</p>
+    <div class="equal-pair__strip">
+      <span>强度 82</span>
+      <span>可信度 高</span>
+    </div>
+  </article>
+  <article class="equal-pair__item">
+    <h3 class="equal-pair__title">风险信号</h3>
+    <p class="equal-pair__body">一句完整判断，解释这个风险为什么需要被处理。</p>
+    <div class="equal-pair__strip">
+      <span>强度 71</span>
+      <span>可信度 中</span>
+    </div>
+  </article>
+</section>
+```
+
+```css
+.equal-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(16px, 2vw, 24px);
+  align-items: stretch;
+}
+.equal-pair__item {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: 12px;
+  min-height: 220px;
+  padding: clamp(20px, 2.2vw, 28px);
+  background: #fff;
+  border: 1px solid rgba(47,111,94,0.12);
+  border-radius: 12px;
+}
+.equal-pair__title {
+  font-size: 1rem;
+  line-height: 1.35;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.equal-pair__body {
+  margin: 0;
+  color: var(--ink-light);
+  font-size: 0.92rem;
+  line-height: 1.75;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.equal-pair__strip,
+.equal-pair__list {
+  padding-top: 12px;
+  border-top: 1px solid rgba(26,26,46,0.08);
+}
+.equal-pair__strip {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  font-size: 0.78rem;
+  color: var(--blue);
+  font-weight: 600;
+}
+.equal-pair__list {
+  list-style: none;
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding-left: 0;
+  font-size: 0.84rem;
+  color: var(--ink-light);
+}
+@media (max-width: 900px) {
+  .equal-pair { grid-template-columns: 1fr; }
+}
+```
+
+**等权规则**:
+- 两侧必须是同一骨架：同宽、同高、同padding、同标题字号、同标题行高。
+- 卡片使用 `align-items: stretch` 和相同 `grid-template-rows`，让正文区吸收高度差。
+- 短CJK标题默认单行，标题不靠图标装饰来制造重量。
+
+**密度预算**:
+- 每侧只允许 `1 title + 1 body + optional secondary strip OR list`。
+- `body` 控制在 2~4 行，表达一个完整判断。
+- `secondary strip` 最多 2 个短指标，或 `list` 最多 3 条单行证据。
+- 同一组 EqualPair 只选一种 secondary slot，不要一边 strip 一边 list。
+
+⚠️ 注意：禁止 asymmetric dumping。
+不要一侧是干净判断，另一侧堆 badge、指标、标签、脚注、长列表和补充说明。
+如果某侧需要更多证据，把证据拆到下一层 drill-down 或新 section，而不是破坏这组等权关系。
+
+---
+
+## 15. Tab切换单栏（Dashboard型）
 
 **适用**: 个人看板、功能切换、数据面板
 
@@ -560,7 +664,7 @@
 
 ---
 
-## 15. 无限画布（Canvas型）
+## 16. 无限画布（Canvas型）
 
 **适用**: 白板应用、信息可视化、自由布局
 
@@ -598,7 +702,7 @@
 
 ---
 
-## 16. Sticky编号侧栏 + 大图杂志卡片
+## 17. Sticky编号侧栏 + 大图杂志卡片
 
 **适用**: 步骤教程、流程拆解、图文并茂的长教程（步骤5~10个）
 
