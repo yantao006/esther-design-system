@@ -113,7 +113,7 @@ Landing页面高频使用的组件：
   padding: clamp(80px, 12vh, 160px) 2rem;
 }
 .cta-section h2 {
-  font-family: 'Noto Serif SC', serif;
+  font-family: var(--font-zh-title, 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif);
   font-size: clamp(1.6rem, 4vw, 2.6rem);
   margin-bottom: 1rem;
 }
