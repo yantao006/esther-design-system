@@ -31,7 +31,9 @@
 | 正文字号 | 18px |
 | 行高 | line-height: 2 |
 | 正文色 | `#1A1A2E`（墨色） |
-| 字体栈 | `-apple-system, 'PingFang SC', 'Helvetica Neue', sans-serif` |
+| 正文字体栈 | `'DM Sans','Noto Sans SC',-apple-system,'PingFang SC','Helvetica Neue',sans-serif` |
+| 英文装饰字体 | `'Fraunces',Georgia,serif` |
+| 中文标题字体 | `'Huiwen Mincho','Noto Serif SC','Songti SC',Georgia,serif` |
 | 标签 | 全部用 `<section>`，禁止 `<div>` |
 
 ---
@@ -40,7 +42,7 @@
 
 ```
 body (background:#f5f5f5)
-└── section (max-width:677px; margin:0 auto; background:#fefcf6; padding:44px 26px 40px)
+└── section (max-width:677px; margin:0 auto; background:#fefcf6; padding:44px 26px 40px; font-family:'DM Sans','Noto Sans SC',-apple-system,'PingFang SC','Helvetica Neue',sans-serif)
     ├── 陶土红 kicker
     ├── 大标题（如有）
     ├── 引言金句
@@ -67,7 +69,7 @@ body (background:#f5f5f5)
 ### 大标题（可选，用于长文叙事）
 ```html
 <section style="text-align:center; margin-bottom:40px; padding:50px 0 40px;">
-  <p style="margin:0 0 12px; font-family:Georgia,'Songti SC',serif; font-size:32px; font-weight:900; color:#1A1A2E; line-height:1.5;">主标题</p>
+  <p style="margin:0 0 12px; font-family:'Huiwen Mincho','Noto Serif SC','Songti SC',Georgia,serif; font-size:32px; font-weight:900; color:#1A1A2E; line-height:1.5;">主标题</p>
   <p style="margin:0 0 24px; font-size:17px; color:#4A4A5A; line-height:1.8;">副标题</p>
 </section>
 ```
@@ -75,7 +77,7 @@ body (background:#f5f5f5)
 ### 引言金句（居中衬线）
 ```html
 <section style="text-align:center; margin-bottom:10px;">
-  <p style="margin:0; font-family:Georgia,'Songti SC',serif; font-size:21px; font-weight:900; line-height:1.9;">金句文字<br>第二行<span style="color:#2F6F5E;">松针绿关键词</span>。</p>
+  <p style="margin:0; font-family:'Huiwen Mincho','Noto Serif SC','Songti SC',Georgia,serif; font-size:21px; font-weight:900; line-height:1.9;">金句文字<br>第二行<span style="color:#2F6F5E;">松针绿关键词</span>。</p>
 </section>
 ```
 
@@ -105,11 +107,11 @@ body (background:#f5f5f5)
 <section style="margin-bottom:52px;">
   <!-- 大淡色英文装饰词 -->
   <section style="margin-bottom:6px;">
-    <span style="font-family:Georgia,'Songti SC',serif; font-style:italic; font-size:68px; font-weight:bold; color:rgba(47,111,94,0.14); line-height:1;">EnglishWord</span>
+    <span style="font-family:'Fraunces',Georgia,serif; font-style:italic; font-size:68px; font-weight:bold; color:rgba(47,111,94,0.14); line-height:1;">EnglishWord</span>
   </section>
   <!-- 衬线标题 -->
   <section style="margin-bottom:10px;">
-    <span style="font-family:Georgia,'Songti SC',serif; font-size:27px; font-weight:900;">中文章节标题</span>
+    <span style="font-family:'Huiwen Mincho','Noto Serif SC','Songti SC',Georgia,serif; font-size:27px; font-weight:900;">中文章节标题</span>
   </section>
   <!-- 琥珀金短条 -->
   <section style="margin-bottom:22px;">
@@ -124,13 +126,13 @@ body (background:#f5f5f5)
 ```html
 <section style="margin-bottom:52px;">
   <section style="margin-bottom:6px;">
-    <span style="font-family:Georgia,'Songti SC',serif; font-style:italic; font-size:68px; font-weight:bold; color:rgba(47,111,94,0.14); line-height:1;">01</span>
+    <span style="font-family:'Fraunces',Georgia,serif; font-style:italic; font-size:68px; font-weight:bold; color:rgba(47,111,94,0.14); line-height:1;">01</span>
   </section>
   <section style="margin-bottom:4px;">
     <span style="font-size:13px; font-weight:bold; letter-spacing:4px; color:#2F6F5E;">STEP 1</span>
   </section>
   <section style="margin-bottom:10px;">
-    <span style="font-family:Georgia,'Songti SC',serif; font-size:27px; font-weight:900;">标题</span>
+    <span style="font-family:'Huiwen Mincho','Noto Serif SC','Songti SC',Georgia,serif; font-size:27px; font-weight:900;">标题</span>
   </section>
   <section style="margin-bottom:22px;">
     <span style="display:inline-block; width:56px; height:6px; background:#E8B86D; border-radius:3px;"></span>
@@ -147,7 +149,7 @@ body (background:#f5f5f5)
 ### 图片占位（模板中使用）
 ```html
 <section style="width:100%; height:200px; border-radius:14px; margin-bottom:20px; background:#FFF8E1; display:flex; align-items:center; justify-content:center; position:relative; overflow:hidden;">
-  <span style="font-family:Georgia,serif; font-size:120px; font-weight:bold; color:rgba(232,184,109,0.3); position:absolute; top:50%; left:50%; transform:translate(-50%,-50%);">IMG</span>
+  <span style="font-family:'Fraunces',Georgia,serif; font-size:120px; font-weight:bold; color:rgba(232,184,109,0.3); position:absolute; top:50%; left:50%; transform:translate(-50%,-50%);">IMG</span>
   <span style="font-size:13px; color:#8A8A9A; position:relative; z-index:1;">配图位置</span>
 </section>
 ```
@@ -177,8 +179,8 @@ body (background:#f5f5f5)
 ### 结尾金句
 ```html
 <section style="text-align:center; margin:48px 0 36px;">
-  <span style="font-family:Georgia,'Songti SC',serif; font-style:italic; font-size:56px; color:rgba(47,111,94,0.18); line-height:1;">"</span>
-  <p style="margin:8px 0 6px; font-family:Georgia,'Songti SC',serif; font-size:21px; font-weight:900; line-height:1.8;">核心金句文字</p>
+  <span style="font-family:'Fraunces',Georgia,serif; font-style:italic; font-size:56px; color:rgba(47,111,94,0.18); line-height:1;">"</span>
+  <p style="margin:8px 0 6px; font-family:'Huiwen Mincho','Noto Serif SC','Songti SC',Georgia,serif; font-size:21px; font-weight:900; line-height:1.8;">核心金句文字</p>
   <p style="margin:0 0 16px; font-size:14px; color:#8A8A9A;">副句 / 补充</p>
   <section style="text-align:center;">
     <span style="display:inline-block; width:36px; height:4px; background:#2F6F5E; border-radius:2px;"></span>
@@ -212,7 +214,7 @@ body (background:#f5f5f5)
 - 普通段落 → `<p>` 标签
 
 ### 叙事长文的章节装饰词
-为每个 `## 标题` 匹配一个英文装饰词（Georgia italic 68px 淡色），例如：
+为每个 `## 标题` 匹配一个英文装饰词（Fraunces italic 68px 淡色），例如：
 - 剧本 → Script
 - 米兰 → Milan
 - 最后 → Finale
