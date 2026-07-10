@@ -2511,7 +2511,7 @@ Caveat字体标题 + 虚线边框，适合轻松/教程类内容。
   color: #1A1A2E;
 }
 .ticket-editorial .city-editorial .airport {
-  font-family: 'Noto Sans SC', sans-serif;
+  font-family: var(--font-body, 'DM Sans', 'Noto Sans SC', sans-serif);
   font-size: 0.72rem;
   font-weight: 400;
   color: #888;
@@ -4168,7 +4168,7 @@ document.querySelectorAll('[data-sparkle-colors]').forEach(el => {
 ```css
 .cool-btn {
   position: relative; cursor: pointer;
-  font-family: 'Noto Sans SC', sans-serif;
+  font-family: var(--font-body, 'DM Sans', 'Noto Sans SC', sans-serif);
   font-size: 1rem; font-weight: 600;
   padding: 16px 32px; border-radius: 12px;
   border: none; transition: all 0.2s;
@@ -4535,7 +4535,7 @@ document.querySelectorAll('[data-sparkle-colors]').forEach(el => {
   position: absolute;
   top: 50%;
   left: 50%;
-  font-family: 'Noto Sans SC', sans-serif;
+  font-family: var(--font-body, 'DM Sans', 'Noto Sans SC', sans-serif);
   font-size: 0.85rem;
   font-weight: 700;
   color: var(--blue);

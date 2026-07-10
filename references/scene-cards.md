@@ -29,7 +29,7 @@
 |------|------|------|
 | 封面/金句大标题 | 72-96px | Noto Serif SC，冲击力 |
 | 页面标题 | 48-60px | Noto Serif SC |
-| 正文/列表项 | 36-42px | Noto Sans SC |
+| 正文/列表项 | 36-42px | DM Sans / Noto Sans SC |
 | 辅助说明 | 28-32px | 浅色、次要信息 |
 | 小标签/badge | 24-28px | 大写字间距标签或小pill |
 | 代码块内文字 | 28-32px | Fira Code |

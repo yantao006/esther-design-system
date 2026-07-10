@@ -153,11 +153,12 @@ AI 每次做设计必须按这个顺序走：
 
 | 用途 | 字体 |
 |------|------|
-| 中文标题 | 汇文明朝体 / Noto Serif SC |
-| 中文正文 | Noto Sans SC |
-| 英文装饰 | Fraunces italic |
-| 手写/注释 | Caveat |
-| 代码/终端 | Fira Code |
+| English display/title | Fraunces italic |
+| English hand/casual | Caveat |
+| English mono/terminal | Fira Code |
+| Chinese title primary | 汇文明朝体 |
+| Chinese title fallback | Noto Serif SC 900 |
+| Body EN+ZH | DM Sans (Latin) · Noto Sans SC + system stack (CJK) |
 
 ### 气质关键词（请根据你的品牌调性修改）
 
