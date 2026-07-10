@@ -60,7 +60,7 @@
   padding: 32px 24px 20px;
 }
 .magazine-card .card-title {
-  font-family: 'Fraunces', 'Noto Serif SC', serif;
+  font-family: var(--font-en-display, 'Fraunces', Georgia, serif);
   font-size: 2rem;
   font-weight: 900;
   line-height: 1.15;
@@ -115,7 +115,7 @@
   pointer-events: none;
 }
 .number-card .card-title {
-  font-family: 'Noto Serif SC', serif;
+  font-family: var(--font-zh-title, 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif);
   font-size: 1.05rem;
   font-weight: 700;
   margin-bottom: 8px;
@@ -170,7 +170,7 @@
 .tag-card .card-pill--yellow { background: rgba(232,184,109,0.25); color: #9a8100; }
 .tag-card .card-pill--red { background: rgba(196,92,74,0.1); color: var(--red); }
 .tag-card .card-title {
-  font-family: 'Noto Serif SC', serif;
+  font-family: var(--font-zh-title, 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif);
   font-size: 1.05rem;
   font-weight: 700;
   margin-bottom: 8px;
@@ -226,7 +226,7 @@
   justify-content: center;
 }
 .icon-card .card-title {
-  font-family: 'Noto Serif SC', serif;
+  font-family: var(--font-zh-title, 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif);
   font-size: 0.95rem;
   font-weight: 700;
   margin-bottom: 6px;
@@ -368,7 +368,7 @@
   position: relative;
 }
 .quote-highlight .quote-title {
-  font-family: 'Noto Serif SC', serif;
+  font-family: var(--font-zh-title, 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif);
   font-size: 1.2rem;
   font-weight: 900;
   margin-bottom: 12px;
@@ -474,7 +474,7 @@
   margin-bottom: 0.25rem;
 }
 .section-title {
-  font-family: 'Noto Serif SC', serif;
+  font-family: var(--font-zh-title, 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif);
   font-weight: 900;
   font-size: clamp(1.4rem, 3vw, 2.2rem);
   color: var(--ink, #1A1A2E);
@@ -506,7 +506,7 @@
   text-align: left;
 }
 .quote-minimal .quote-body {
-  font-family: 'Noto Serif SC', serif;
+  font-family: var(--font-zh-title, 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif);
   font-weight: 700;
   font-size: 1.1rem;
   line-height: 2;
@@ -524,7 +524,7 @@
   margin-bottom: 2rem;
 }
 .quote-minimal .quote-conclusion {
-  font-family: 'Noto Serif SC', serif;
+  font-family: var(--font-zh-title, 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif);
   font-size: 1.2rem;
   font-weight: 900;
   color: var(--blue, #2F6F5E);
@@ -919,7 +919,7 @@ document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
   line-height: 1;
 }
 .viral-pullquote p {
-  font-family: 'Noto Serif SC', serif;
+  font-family: var(--font-zh-title, 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif);
   font-size: clamp(1.1rem, 2vw, 1.4rem);
   font-weight: 700;
   line-height: 1.8;
@@ -999,7 +999,7 @@ document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
   display: block;
 }
 .tip-title {
-  font-family: 'Noto Serif SC', serif;
+  font-family: var(--font-zh-title, 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif);
   font-weight: 900;
   font-size: clamp(1.4rem, 3vw, 2.2rem);
   margin-top: -0.5rem;
@@ -1126,7 +1126,7 @@ nav.scrolled {
 .chair-number-card:nth-child(2) .chair-big-num { color: rgba(232,184,109,0.15); }
 .chair-number-card:nth-child(3) .chair-big-num { color: rgba(196,92,74,0.08); }
 .chair-number-card h3 {
-  font-family: 'Noto Serif SC', serif;
+  font-family: var(--font-zh-title, 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif);
   font-size: 1.1rem;
   font-weight: 700;
   margin-bottom: 10px;
@@ -1265,7 +1265,7 @@ nav.scrolled {
 .chair-dashed-card:nth-child(2) .chair-label { color: #9a8100; }
 .chair-dashed-card:nth-child(3) .chair-label { color: var(--red); }
 .chair-dashed-card h3 {
-  font-family: 'Noto Serif SC', serif;
+  font-family: var(--font-zh-title, 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif);
   font-size: 1.05rem;
   font-weight: 700;
   margin-bottom: 8px;
@@ -1320,7 +1320,7 @@ nav.scrolled {
   margin-bottom: 16px;
 }
 .chair-gradient-card h3 {
-  font-family: 'Noto Serif SC', serif;
+  font-family: var(--font-zh-title, 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif);
   font-size: 1.05rem;
   font-weight: 700;
   margin-bottom: 10px;
@@ -2094,7 +2094,7 @@ Caveat字体标题 + 虚线边框，适合轻松/教程类内容。
   margin-bottom: 0.25rem;
 }
 .section-editorial .section-title {
-  font-family: 'Noto Serif SC', serif;
+  font-family: var(--font-zh-title, 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif);
   font-weight: 900;
   font-size: clamp(1.4rem, 3vw, 2.2rem);
   color: var(--ink, #1A1A2E);
@@ -2505,13 +2505,13 @@ Caveat字体标题 + 虚线边框，适合轻松/教程类内容。
   margin-bottom: 28px;
 }
 .ticket-editorial .city-editorial {
-  font-family: 'Noto Serif SC', serif;
+  font-family: var(--font-zh-title, 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif);
   font-size: clamp(1.1rem, 2.5vw, 1.5rem);
   font-weight: 700;
   color: #1A1A2E;
 }
 .ticket-editorial .city-editorial .airport {
-  font-family: 'Noto Sans SC', sans-serif;
+  font-family: var(--font-body, 'DM Sans', 'Noto Sans SC', sans-serif);
   font-size: 0.72rem;
   font-weight: 400;
   color: #888;
@@ -2711,7 +2711,7 @@ Caveat字体标题 + 虚线边框，适合轻松/教程类内容。
   padding: clamp(24px, 3vw, 40px) 0;
 }
 .hotel-editorial .hotel-name-zh {
-  font-family: 'Noto Serif SC', serif;
+  font-family: var(--font-zh-title, 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif);
   font-weight: 900;
   font-size: clamp(1.8rem, 5vw, 2.8rem);
   line-height: 1.2;
@@ -2897,7 +2897,7 @@ CSS Grid两栏布局、2px粗边框系统、酒店名跨列、日期松针绿大
   border-bottom: 2px solid var(--ink);
 }
 .hotel-grid .eg-title h3 {
-  font-family: 'Noto Serif SC', serif;
+  font-family: var(--font-zh-title, 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif);
   font-weight: 900;
   font-size: clamp(1.4rem, 3.5vw, 2rem);
   line-height: 1.2;
@@ -2989,7 +2989,7 @@ CSS Grid两栏布局、2px粗边框系统、酒店名跨列、日期松针绿大
   padding: clamp(40px, 6vh, 80px) clamp(24px, 4vw, 60px);
 }
 .masthead {
-  font-family: 'Playfair Display', 'Noto Serif SC', serif;
+  font-family: var(--font-en-display, 'Fraunces', Georgia, serif);
   font-size: clamp(2rem, 5vw, 3.5rem);
   font-weight: 900;
   text-align: center;
@@ -3011,7 +3011,7 @@ CSS Grid两栏布局、2px粗边框系统、酒店名跨列、日期松针绿大
   line-height: 1.85;
 }
 .news-headline {
-  font-family: 'Playfair Display', 'Noto Serif SC', serif;
+  font-family: var(--font-zh-title, 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif);
   font-size: 1.3rem;
   font-weight: 900;
   margin-bottom: 10px;
@@ -3085,7 +3085,7 @@ CSS Grid两栏布局、2px粗边框系统、酒店名跨列、日期松针绿大
   z-index: 2;
 }
 .mag-title {
-  font-family: 'Playfair Display', 'Fraunces', 'Noto Serif SC', serif;
+  font-family: var(--font-en-display, 'Fraunces', Georgia, serif);
   font-size: clamp(3rem, 9vw, 6rem);
   font-weight: 900;
   color: #fff;
@@ -3146,7 +3146,7 @@ CSS Grid两栏布局、2px粗边框系统、酒店名跨列、日期松针绿大
   background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='100' height='100' fill='none' stroke='%23e8e4dc' stroke-width='0.5'/%3E%3C/svg%3E");
 }
 .type-header {
-  font-family: 'DM Mono', 'Fira Code', monospace;
+  font-family: var(--font-mono, 'Fira Code', ui-monospace, monospace);
   font-size: 1.8rem;
   font-weight: 400;
   border-bottom: 2px solid #333;
@@ -3155,7 +3155,7 @@ CSS Grid两栏布局、2px粗边框系统、酒店名跨列、日期松针绿大
   margin-bottom: 2rem;
 }
 .type-content {
-  font-family: 'DM Mono', 'Fira Code', monospace;
+  font-family: var(--font-mono, 'Fira Code', ui-monospace, monospace);
   font-size: 0.88rem;
   line-height: 2.4;
   max-width: 650px;
@@ -3186,7 +3186,7 @@ CSS Grid两栏布局、2px粗边框系统、酒店名跨列、日期松针绿大
 ```
 
 **使用原则**：
-- 等宽字体只用 `DM Mono` 或 `Fira Code`
+- 等宽字体只用 `Fira Code` 或 `--font-mono`
 - 行距宽松（line-height ≥ 2），营造逐行阅读的节奏感
 - 用 `>` 前缀模拟引用/输入，用 `##` 模拟标题层级
 - 闪烁光标用CSS animation实现，增加“正在输入”的动态感
@@ -3843,7 +3843,7 @@ function flipStack() {
 ```html
 <section style="min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #EFE8D8; text-align: center; padding: 60px;">
   <div>
-    <p style="font-family: 'Libre Baskerville', serif; font-style: italic; font-size: clamp(1.5rem, 3.5vw, 2.5rem); line-height: 1.8; max-width: 750px; color: #2C2A26;">"Quote text here."</p>
+    <p style="font-family: var(--font-en-display, 'Fraunces', Georgia, serif); font-style: italic; font-size: clamp(1.5rem, 3.5vw, 2.5rem); line-height: 1.8; max-width: 750px; color: #2C2A26;">"Quote text here."</p>
     <p style="font-size: 0.75rem; color: #8E8880; margin-top: 24px; letter-spacing: 0.15em; text-transform: uppercase;">— Attribution</p>
   </div>
 </section>
@@ -3863,7 +3863,7 @@ function flipStack() {
     <img src="[portrait]" style="width: 100%; height: 100%; object-fit: cover;">
   </div>
   <div style="width: 55%; padding: 60px 80px;">
-    <p style="font-family: 'Libre Baskerville', serif; font-style: italic; font-size: clamp(1.1rem, 2.2vw, 1.5rem); line-height: 2;">"Quote"</p>
+    <p style="font-family: var(--font-en-display, 'Fraunces', Georgia, serif); font-style: italic; font-size: clamp(1.1rem, 2.2vw, 1.5rem); line-height: 2;">"Quote"</p>
     <p style="font-size: 0.72rem; color: #B87333; margin-top: 20px; font-weight: 600; letter-spacing: 0.1em;">ATTRIBUTION</p>
     <p style="font-size: 0.78rem; color: #8E8880; margin-top: 16px; line-height: 1.8;">Summary text.</p>
   </div>
@@ -3879,7 +3879,7 @@ function flipStack() {
 ```html
 <section style="min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #F5F5F0; padding: 60px;">
   <div style="max-width: 500px; text-align: left;">
-    <p style="font-family: 'Libre Baskerville', serif; font-size: 1.1rem; line-height: 2.2; color: #2C2A26;">"Quote text here."</p>
+    <p style="font-family: var(--font-en-display, 'Fraunces', Georgia, serif); font-size: 1.1rem; line-height: 2.2; color: #2C2A26;">"Quote text here."</p>
     <div style="display: flex; align-items: center; gap: 12px; margin-top: 32px;">
       <div style="width: 32px; height: 1px; background: #D4A574;"></div>
       <span style="font-size: 0.68rem; color: #8E8880; letter-spacing: 0.12em; text-transform: uppercase;">Attribution</span>
@@ -3900,7 +3900,7 @@ function flipStack() {
 
 ```css
 .tl-v1 .tc .num { font-family: 'Caveat', cursive; font-size: 1rem; color: var(--ink-faint); margin-bottom: 4px; }
-.tl-v1 .tc h3 { font-family: 'Noto Serif SC', serif; font-size: 1.4rem; font-weight: 900; margin-bottom: 8px; }
+.tl-v1 .tc h3 { font-family: var(--font-zh-title, 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif); font-size: 1.4rem; font-weight: 900; margin-bottom: 8px; }
 .tl-v1 .tc:nth-child(1) h3 { color: var(--blue); }
 .tl-v1 .tc:nth-child(2) h3 { color: var(--red); }
 .tl-v1 .tc:nth-child(3) h3 { color: #805AD5; }
@@ -3914,7 +3914,7 @@ function flipStack() {
 
 ```css
 .tl-v2 .tc { text-align: center; padding: 28px 18px; }
-.tl-v2 .tc h3 { font-family: 'Noto Serif SC', serif; font-size: 1.5rem; font-weight: 900; display: inline; }
+.tl-v2 .tc h3 { font-family: var(--font-zh-title, 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif); font-size: 1.5rem; font-weight: 900; display: inline; }
 .tl-v2 .tc:nth-child(1) h3 { background: linear-gradient(180deg, transparent 55%, rgba(47,111,94,.15) 55%); }
 .tl-v2 .tc:nth-child(2) h3 { background: linear-gradient(180deg, transparent 55%, rgba(232,184,109,.3) 55%); }
 .tl-v2 .tc:nth-child(3) h3 { background: linear-gradient(180deg, transparent 55%, rgba(196,92,74,.15) 55%); }
@@ -3929,7 +3929,7 @@ function flipStack() {
 ```css
 .tl-v3 .tc { padding: 26px 20px; }
 .tl-v3 .tc .emoji { font-size: 2rem; margin-bottom: 10px; }
-.tl-v3 .tc h3 { font-family: 'Noto Serif SC', serif; font-size: 1.35rem; font-weight: 900; margin-bottom: 8px; }
+.tl-v3 .tc h3 { font-family: var(--font-zh-title, 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif); font-size: 1.35rem; font-weight: 900; margin-bottom: 8px; }
 .tl-v3 .tc:nth-child(1) h3 { color: var(--blue); }
 .tl-v3 .tc:nth-child(2) h3 { color: #d4930a; }
 .tl-v3 .tc:nth-child(3) h3 { color: var(--red); }
@@ -3944,7 +3944,7 @@ function flipStack() {
 ```css
 .tl-v5 .tc { padding: 28px 20px; position: relative; overflow: hidden; }
 .tl-v5 .tc .bg-char { position: absolute; top: -10px; right: -5px; font-family: 'Fraunces', serif; font-size: 5rem; font-weight: 900; opacity: .04; line-height: 1; pointer-events: none; }
-.tl-v5 .tc h3 { font-family: 'Noto Serif SC', serif; font-size: 1.5rem; font-weight: 900; margin-bottom: 8px; position: relative; }
+.tl-v5 .tc h3 { font-family: var(--font-zh-title, 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif); font-size: 1.5rem; font-weight: 900; margin-bottom: 8px; position: relative; }
 .tl-v5 .tc:nth-child(1) h3 { color: var(--blue); }
 .tl-v5 .tc:nth-child(2) h3 { color: var(--red); }
 .tl-v5 .tc:nth-child(3) h3 { color: #805AD5; }
@@ -4016,7 +4016,7 @@ Your second line — keep it short
   padding: 12px 24px;
 }
 .sparkles-text {
-  font-family: 'Noto Serif SC', serif;
+  font-family: var(--font-zh-title, 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif);
   font-weight: 900;
   font-size: clamp(3rem, 8vw, 5.5rem);
   color: var(--blue); /* 或var(--ink)，与星光互斥 */
@@ -4097,7 +4097,7 @@ document.querySelectorAll('[data-sparkle-colors]').forEach(el => {
   filter: url(#threshold) blur(0.6px);
 }
 .morph-text {
-  font-family: 'Noto Serif SC', serif;
+  font-family: var(--font-zh-title, 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif);
   font-weight: 900;
   font-size: clamp(3rem, 8vw, 6rem);
   position: absolute;
@@ -4168,7 +4168,7 @@ document.querySelectorAll('[data-sparkle-colors]').forEach(el => {
 ```css
 .cool-btn {
   position: relative; cursor: pointer;
-  font-family: 'Noto Sans SC', sans-serif;
+  font-family: var(--font-body, 'DM Sans', 'Noto Sans SC', sans-serif);
   font-size: 1rem; font-weight: 600;
   padding: 16px 32px; border-radius: 12px;
   border: none; transition: all 0.2s;
@@ -4256,7 +4256,7 @@ document.querySelectorAll('[data-sparkle-colors]').forEach(el => {
 
 ```css
 .typing-container {
-  font-family: 'Noto Serif SC', serif;
+  font-family: var(--font-zh-title, 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif);
   font-size: clamp(1.6rem, 4vw, 2.4rem);
   font-weight: 700;
   color: var(--ink);
@@ -4316,7 +4316,7 @@ document.querySelectorAll('[data-sparkle-colors]').forEach(el => {
   display: flex;
   flex-wrap: wrap;
   font-weight: 300;
-  font-family: 'Noto Serif SC', serif;
+  font-family: var(--font-zh-title, 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif);
   font-size: clamp(2rem, 5vw, 3.2rem);
   color: var(--ink);
 }
@@ -4358,7 +4358,7 @@ document.querySelectorAll('[data-sparkle-colors]').forEach(el => {
 })();
 ```
 
-⚠️ hover颜色用松针绿。字体用衬线体（Noto Serif SC）效果最好。
+⚠️ hover颜色用松针绿。字体用中文标题栈（Huiwen Mincho / Noto Serif SC）效果最好。
 
 ---
 
@@ -4535,7 +4535,7 @@ document.querySelectorAll('[data-sparkle-colors]').forEach(el => {
   position: absolute;
   top: 50%;
   left: 50%;
-  font-family: 'Noto Sans SC', sans-serif;
+  font-family: var(--font-body, 'DM Sans', 'Noto Sans SC', sans-serif);
   font-size: 0.85rem;
   font-weight: 700;
   color: var(--blue);

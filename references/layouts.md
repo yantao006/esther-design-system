@@ -701,7 +701,7 @@
 .step-item:nth-child(3n+2) .step-num { color: rgba(232,184,109,0.35); }
 .step-item:nth-child(3n) .step-num { color: rgba(196,92,74,0.2); }
 .step-item .step-info h4 {
-  font-family: 'Noto Serif SC', serif;
+  font-family: var(--font-zh-title, 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif);
   font-size: 1.3rem;
   font-weight: 900;
   margin-bottom: 8px;

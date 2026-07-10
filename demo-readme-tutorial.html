@@ -6,11 +6,11 @@
   <title>Esther's Design Skill — 把审美写成操作手册</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,700&family=Caveat:wght@400;700&family=Noto+Serif+SC:wght@700;900&family=Noto+Sans+SC:wght@400;500;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,700&family=Caveat:wght@400;700&family=Fira+Code:wght@400;500;600&family=Noto+Serif+SC:wght@700;900&family=Noto+Sans+SC:wght@400;500;700;900&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <style>
     @font-face {
       font-family: 'Huiwen Mincho';
-      src: url('HuiwenMincho.ttf') format('truetype');
+      src: url('assets/fonts/HuiwenMincho.ttf') format('truetype');
       font-weight: normal;
       font-style: normal;
       font-display: swap;
@@ -28,12 +28,17 @@
       --ink-light: #4A4A5A;
       --ink-faint: #8A8A9A;
       --dark-panel: #151821;
+      --font-en-display: 'Fraunces', Georgia, serif;
+      --font-hand: 'Caveat', cursive;
+      --font-mono: 'Fira Code', ui-monospace, monospace;
+      --font-zh-title: 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif;
+      --font-body: 'DM Sans', 'Noto Sans SC', -apple-system, 'PingFang SC', 'Helvetica Neue', sans-serif;
     }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
-      font-family: 'Noto Sans SC', -apple-system, 'PingFang SC', 'Helvetica Neue', sans-serif;
+      font-family: var(--font-body);
       font-size: 16px;
       line-height: 1.7;
       color: var(--ink);
@@ -117,7 +122,7 @@
       margin-bottom: 0.75rem;
     }
     .hero h1 {
-      font-family: 'Huiwen Mincho', 'Noto Serif SC', serif;
+      font-family: var(--font-zh-title);
       font-weight: 900;
       font-size: clamp(2.4rem, 6vw, 4.5rem);
       line-height: 1.2;
@@ -191,7 +196,7 @@
       margin-bottom: 0.25rem;
     }
     .section-title {
-      font-family: 'Huiwen Mincho', 'Noto Serif SC', serif;
+      font-family: var(--font-zh-title);
       font-weight: 900;
       font-size: clamp(1.4rem, 3vw, 2.2rem);
     }
@@ -266,7 +271,7 @@
       line-height: 1;
     }
     .logic-pullquote p {
-      font-family: 'Huiwen Mincho', 'Noto Serif SC', serif;
+      font-family: var(--font-zh-title);
       font-size: clamp(1rem, 2vw, 1.25rem);
       font-weight: 700;
       line-height: 1.8;
@@ -309,7 +314,7 @@
       margin-bottom: 12px;
     }
     .scene-card h3 {
-      font-family: 'Huiwen Mincho', 'Noto Serif SC', serif;
+      font-family: var(--font-zh-title);
       font-size: 1rem;
       font-weight: 700;
       margin-bottom: 8px;
@@ -449,7 +454,7 @@
       background: var(--cream-dark);
     }
     .brand-left h2 {
-      font-family: 'Huiwen Mincho', 'Noto Serif SC', serif;
+      font-family: var(--font-zh-title);
       font-weight: 900;
       font-size: clamp(1.6rem, 3.5vw, 2.4rem);
       margin-bottom: 1rem;
@@ -615,7 +620,7 @@
     .checklist-card:nth-child(2) .checklist-dot { background: var(--yellow); color: var(--ink); }
     .checklist-card:nth-child(3) .checklist-dot { background: var(--blue); }
     .checklist-card h3 {
-      font-family: 'Huiwen Mincho', 'Noto Serif SC', serif;
+      font-family: var(--font-zh-title);
       font-size: 1.1rem;
       font-weight: 700;
       margin-bottom: 10px;
@@ -1023,7 +1028,7 @@
         </div>
         <div class="font-list">
           <div class="font-item">
-            <span class="font-sample" style="font-family: 'Huiwen Mincho', 'Noto Serif SC', serif;">汇文明朝体</span>
+            <span class="font-sample" style="font-family: var(--font-zh-title);">汇文明朝体</span>
             <span class="font-usage">中文标题</span>
           </div>
           <div class="font-item">

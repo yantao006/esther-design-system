@@ -4,6 +4,7 @@ This file is the project's committed home for project-intrinsic agent knowledge:
 
 - Add durable project-specific notes here as they are discovered through real work.
 - This fork's default brand configuration is Palette A 松间手账 with the default avatar at `assets/avatar.jpg`; use `brand-dna.md` and `README.md` as the authoritative source.
+- The final font pool is native Esther P1 roles with `DM Sans` added to the body stack; use `brand-dna.md` for the exact roles and CSS tokens.
 
 ## Maintaining this file
 

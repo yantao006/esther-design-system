@@ -33,7 +33,7 @@
 | 英文标题/装饰 | `Fraunces` (Google Fonts) | italic用于副标题、accent文字 |
 | 中文标题首选 | `Huiwen Mincho`（汇文明朝体） | 品牌真正用的标题字体，需本地字体文件 |
 | 中文标题备选 | `Noto Serif SC` (Google Fonts) | 当无汇文明朝体时使用 |
-| 正文/UI | `Noto Sans SC` + 系统栈 `-apple-system, 'PingFang SC', 'Helvetica Neue', sans-serif` | 无衬线保证可读性 |
+| 正文/UI | `DM Sans` (Latin) · `Noto Sans SC` + 系统栈 `-apple-system, 'PingFang SC', 'Helvetica Neue', sans-serif` | 最终正文栈，英文更温和，中文保持可读 |
 | 手写装饰 | `Caveat` (Google Fonts) | 轻松标注、注释性文字 |
 
 ### 字号层次（全部用 `clamp()` 做fluid sizing）

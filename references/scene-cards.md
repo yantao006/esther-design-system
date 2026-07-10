@@ -29,7 +29,7 @@
 |------|------|------|
 | 封面/金句大标题 | 72-96px | Noto Serif SC，冲击力 |
 | 页面标题 | 48-60px | Noto Serif SC |
-| 正文/列表项 | 36-42px | Noto Sans SC |
+| 正文/列表项 | 36-42px | DM Sans / Noto Sans SC |
 | 辅助说明 | 28-32px | 浅色、次要信息 |
 | 小标签/badge | 24-28px | 大写字间距标签或小pill |
 | 代码块内文字 | 28-32px | Fira Code |
@@ -113,7 +113,7 @@
 
 用于 Twitter/Instagram 等出海平台的英文卡片，在上述规范基础上调整：
 
-- 标题/金句用 **Fraunces italic**（替代中文的 Noto Serif SC），手写标注用 **Caveat**
+- 英文标题/金句用 **Fraunces italic**，中文标题/金句继续用 **Huiwen Mincho / Noto Serif SC**，手写标注用 **Caveat**
 - 文案风格：除专有名词/缩写外全小写，句首字母大写
 - 英文单词较长，标题字号可比中文规范上浮（封面可到 110-130px），注意单词换行不截断
 - 尾页 CTA 用你的固定英文短语替代「关注 + 作者名」，签名档用英文版（见 `components.md` #43）

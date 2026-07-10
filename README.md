@@ -107,6 +107,7 @@ esther-design-system/
 │   ├── template-landing.html       活动页模板
 │   ├── template-app.html           App型模板
 │   ├── template-cards.html         小红书卡片模板
+│   ├── template-wechat.html        公众号排版模板
 │   ├── html2canvas.min.js          卡片导出依赖
 │   ├── avatar-placeholder.svg      占位头像(保留备用)
 │   └── avatar.jpg                  Palette A fork 默认头像(可替换)
@@ -153,11 +154,12 @@ AI 每次做设计必须按这个顺序走：
 
 | 用途 | 字体 |
 |------|------|
-| 中文标题 | 汇文明朝体 / Noto Serif SC |
-| 中文正文 | Noto Sans SC |
-| 英文装饰 | Fraunces italic |
-| 手写/注释 | Caveat |
-| 代码/终端 | Fira Code |
+| English display/title | Fraunces italic |
+| English hand/casual | Caveat |
+| English mono/terminal | Fira Code |
+| Chinese title primary | 汇文明朝体 |
+| Chinese title fallback | Noto Serif SC 900 |
+| Body EN+ZH | DM Sans (Latin) · Noto Sans SC + system stack (CJK) |
 
 ### 气质关键词（请根据你的品牌调性修改）
 

@@ -1,4 +1,4 @@
-# Brand DNA — 品牌基因
+# Brand DNA - 品牌基因
 
 > ⚠️ **使用前请确认配置：** 下面是 Palette A · 松间手账默认三色配色，可直接使用。
 > 如需换成你自己的品牌色，替换三个色值并同步修改模板 `:root` 变量。
@@ -45,14 +45,28 @@
 
 ### 推荐字体池
 
-| 场景 | 推荐 | 备注 |
-|------|------|------|
-| 英文装饰/标题 | `Fraunces` (italic) | 有品质的衬线体 |
-| 英文手写/轻松 | `Caveat` | 手绘感、标注、注释 |
-| 英文等宽/终端 | `Fira Code` | 技术/终端场景专用 |
-| 中文标题首选 | `Huiwen Mincho`（汇文明朝体） | 需本地ttf文件 |
-| 中文标题备选 | `Noto Serif SC` (900) | 无本地字体时的衬线体fallback |
-| 中文正文 | `Noto Sans SC` + 系统栈 | 跨平台无衬线 |
+| Role | Font | Notes |
+|------|------|-------|
+| English display/title | `Fraunces` (often italic) | quality serif, accents, EN display |
+| English hand/casual | `Caveat` | annotations, handwritten notes |
+| English mono/terminal | `Fira Code` | tech/terminal only |
+| Chinese title primary | `Huiwen Mincho`（汇文明朝体） | true title face; local ttf when available |
+| Chinese title fallback | `Noto Serif SC` 900 | webfont when no Huiwen file |
+| Body EN+ZH | `DM Sans` (Latin) · `Noto Sans SC` + system stack (CJK) | only role changed from pure P1 |
+
+### CSS字体变量
+
+```css
+--font-en-display: 'Fraunces', Georgia, serif; /* italic when decorative */
+--font-hand: 'Caveat', cursive;
+--font-mono: 'Fira Code', ui-monospace, monospace;
+--font-zh-title: 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif;
+--font-body: 'DM Sans', 'Noto Sans SC', -apple-system, 'PingFang SC', 'Helvetica Neue', sans-serif;
+```
+
+Google Fonts 无 Huiwen 文件时加载 `Fraunces`、`Caveat`、`Fira Code`、`Noto Serif SC`、`Noto Sans SC`、`DM Sans`。
+如已有合法的汇文明朝体文件，可放在 `assets/fonts/HuiwenMincho.ttf` 并按需启用本地 `@font-face`。
+模板文件在 `assets/` 目录内时，`url()` 路径应写为 `fonts/HuiwenMincho.ttf`。
 
 ### 字号系统（fluid sizing）
 - Hero大标题: `clamp(2.8rem, 7vw, 5.5rem)`

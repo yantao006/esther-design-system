@@ -6,7 +6,7 @@
   <title><!-- 活动标题 --></title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&family=Caveat:wght@400;700&family=Noto+Serif+SC:wght@700;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,700&family=Caveat:wght@400;700&family=Fira+Code:wght@400;500;600&family=Noto+Serif+SC:wght@700;900&family=Noto+Sans+SC:wght@400;500;700;900&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <style>
     /* === CSS变量 === */
     :root { --_esther-ds: "esthersjw-v1";
@@ -21,6 +21,11 @@
       --ink-light: #4A4A5A;
       --ink-faint: #8A8A9A;
       --dark-panel: #151821;
+      --font-en-display: 'Fraunces', Georgia, serif;
+      --font-hand: 'Caveat', cursive;
+      --font-mono: 'Fira Code', ui-monospace, monospace;
+      --font-zh-title: 'Huiwen Mincho', 'Noto Serif SC', 'Songti SC', serif;
+      --font-body: 'DM Sans', 'Noto Sans SC', -apple-system, 'PingFang SC', 'Helvetica Neue', sans-serif;
       /* 合作品牌色（按需启用） */
       /* --partner: #F1752D; */
     }
@@ -28,7 +33,7 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
-      font-family: 'Noto Sans SC', -apple-system, 'PingFang SC', 'Helvetica Neue', sans-serif;
+      font-family: var(--font-body);
       font-size: 16px;
       line-height: 1.7;
       color: var(--ink);
@@ -59,7 +64,7 @@
     }
 
     .hero h1 {
-      font-family: 'Noto Serif SC', serif;
+      font-family: var(--font-zh-title);
       font-weight: 900;
       font-size: clamp(2.8rem, 7vw, 5.5rem);
       line-height: 1.15;
@@ -90,7 +95,7 @@
     }
 
     .section-number {
-      font-family: 'Fraunces', serif;
+      font-family: var(--font-en-display);
       font-style: italic;
       font-size: clamp(1.4rem, 3vw, 2rem);
       color: var(--blue);
@@ -100,7 +105,7 @@
     }
 
     .section-title {
-      font-family: 'Noto Serif SC', serif;
+      font-family: var(--font-zh-title);
       font-weight: 900;
       font-size: clamp(1.4rem, 3vw, 2.2rem);
     }
@@ -137,7 +142,7 @@
     }
 
     .dark-section .quote-text {
-      font-family: 'Noto Serif SC', serif;
+      font-family: var(--font-zh-title);
       font-size: clamp(1.3rem, 3vw, 2rem);
       font-weight: 700;
       line-height: 1.8;
@@ -171,7 +176,7 @@
       line-height: 1;
     }
     .viral-pullquote p {
-      font-family: 'Noto Serif SC', serif;
+      font-family: var(--font-zh-title);
       font-size: clamp(1.1rem, 2vw, 1.4rem);
       font-weight: 700;
       line-height: 1.8;
@@ -183,7 +188,7 @@
       padding: clamp(80px, 12vh, 160px) 2rem;
     }
     .cta-section h2 {
-      font-family: 'Noto Serif SC', serif;
+      font-family: var(--font-zh-title);
       font-size: clamp(1.6rem, 4vw, 2.6rem);
       margin-bottom: 1rem;
     }
